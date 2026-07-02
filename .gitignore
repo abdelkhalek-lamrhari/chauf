@@ -1,0 +1,19 @@
+# --- NEVER commit: live WhatsApp session (auth tokens) ---
+wa_profile/
+
+# Python env
+venv/
+__pycache__/
+*.pyc
+
+# Debug artifacts / screenshots / dumps
+*.png
+*.html
+last_message.html
+last_incoming.html
+probe_msg.html
+
+# Runtime state / logs
+.morning_greet
+bot.log
+*.output
